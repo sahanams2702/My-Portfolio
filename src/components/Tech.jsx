@@ -28,7 +28,7 @@ const Tech = () => {
           variants={fadeIn("", "", 0.1, 1)}
           className='tech-description'
         >
-          I stay current with modern web technologies and continuously expand my skillset to build cutting-edge applications.
+          I build full-stack applications with React, Next.js and NestJS, and AI-powered products with LLMs, LangChain and OpenAI, backed by Python, PostgreSQL and SQL Server.
         </motion.p>
 
         <motion.div

@@ -95,8 +95,7 @@ const Navbar = () => {
         >
           <img src={logo} alt='logo' className='navbar-logo' />
           <p className='navbar-name'>
-            Tanmay
-            <span className='navbar-role'>| Srivastava</span>
+            Sahana MS
           </p>
         </Link>
 

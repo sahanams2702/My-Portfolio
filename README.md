@@ -176,5 +176,5 @@ Fonts are imported in `src/index.css`. To change them, simply update the Google 
 ---
 
 <div align="center">
-  Made with ❤️ by <b>Tanmay</b>
+  Made with ❤️ by <b>Sahana MS</b>
 </div>

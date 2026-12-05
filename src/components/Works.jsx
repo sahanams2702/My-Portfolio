@@ -31,23 +31,25 @@ const ProjectCard = ({
             className='project-image'
           />
 
-          <div className='project-action-row'>
-            <a
-              href={source_code_link}
-              target='_blank'
-              rel='noreferrer'
-              aria-label={`Open ${name} project`}
-              className='project-link group'
-            >
-              <img
-                src={github}
-                alt=''
-                className='project-link-icon'
-              />
-              <FaExternalLinkAlt className='project-link-arrow' aria-hidden='true' />
-              <span className='project-tooltip'>Open project</span>
-            </a>
-          </div>
+          {source_code_link && (
+            <div className='project-action-row'>
+              <a
+                href={source_code_link}
+                target='_blank'
+                rel='noreferrer'
+                aria-label={`Open ${name} project`}
+                className='project-link group'
+              >
+                <img
+                  src={github}
+                  alt=''
+                  className='project-link-icon'
+                />
+                <FaExternalLinkAlt className='project-link-arrow' aria-hidden='true' />
+                <span className='project-tooltip'>Open project</span>
+              </a>
+            </div>
+          )}
         </div>
 
         <div className='project-content'>

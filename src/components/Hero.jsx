@@ -24,7 +24,7 @@ const Hero = () => {
               viewport={{ once: false, amount: 0.25 }}
               className='hero-name'
             >
-              Tanmay
+              Sahana MS
             </motion.span>
           </h1>
 
@@ -35,7 +35,7 @@ const Hero = () => {
             viewport={{ once: false, amount: 0.25 }}
             className='hero-subtitle'
           >
-            I develop 3D visuals, user <br className='hero-line-break' />
+            I develop user <br className='hero-line-break' />
             interfaces and web applications
           </motion.p>
 
@@ -51,9 +51,6 @@ const Hero = () => {
             </a>
             <a href="#" className="hero-social-link" aria-label='LinkedIn'>
               <FaLinkedin />
-            </a>
-            <a href="#" className="hero-social-link" aria-label='Twitter'>
-              <FaTwitter />
             </a>
           </motion.div>
         </div>

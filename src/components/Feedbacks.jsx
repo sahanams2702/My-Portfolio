@@ -1,12 +1,9 @@
-import React from "react";
-import './Feedbacks.css';
 import { motion } from "framer-motion";
 import { FaQuoteLeft } from "react-icons/fa";
 
 import { styles } from "../styles";
 import { SectionWrapper } from "../hoc";
 import { fadeIn, textVariant } from "../utils/motion";
-import { testimonials } from "../constants";
 
 const FeedbackCard = ({
   index,
@@ -61,36 +58,5 @@ const FeedbackCard = ({
   </motion.div>
 );
 
-const Feedbacks = () => {
-  return (
-    <div className={`mt-12 bg-black-100 rounded-[20px] overflow-hidden relative`}>
-      {/* CSS Background Design */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-[-10%] right-[-5%] w-[400px] h-[400px] rounded-full bg-gradient-to-br from-[#915eff] via-[#6333dd] to-transparent opacity-10 blur-[100px]" />
-        <div className="absolute bottom-[-10%] left-[-5%] w-[300px] h-[300px] rounded-full bg-gradient-to-tr from-[#915eff] to-transparent opacity-10 blur-[80px]" />
-
-        {/* Abstract shapes */}
-        <div className="absolute top-[20%] left-[10%] w-20 h-20 border-2 border-[#915eff]/20 rounded-full animate-pulse" />
-        <div className="absolute bottom-[20%] right-[10%] w-16 h-16 border border-white/10 rotate-45" />
-      </div>
-      <div
-        className={`bg-tertiary rounded-t-[20px] ${styles.padding} min-h-[300px] relative`}
-      >
-        <motion.div variants={textVariant()}>
-          <p className={`${styles.sectionSubText} font-["Playfair_Display"] italic tracking-wider`}>What others say</p>
-          <h2 className={`${styles.sectionHeadText} font-["Oswald"] font-bold uppercase tracking-wide`}>Testimonials.</h2>
-        </motion.div>
-        {/* Subtle gradient overlay for depth */}
-        <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-black-100 to-transparent" />
-      </div>
-
-      <div className={`-mt-20 pb-14 ${styles.paddingX} flex flex-wrap gap-7 justify-center`}>
-        {testimonials.map((testimonial, index) => (
-          <FeedbackCard key={testimonial.name} index={index} {...testimonial} />
-        ))}
-      </div>
-    </div>
-  );
-};
 
 export default SectionWrapper(Feedbacks, "");
